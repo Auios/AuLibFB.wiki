@@ -13,5 +13,4 @@
 `flags as long = 0`
 
 **Returns**
-
 `as AuWnd`
