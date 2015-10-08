@@ -8,6 +8,10 @@ _or_
 
 `flag as byte,as zstring*48 = "Application"`
 
+**Return:**
+
+`AuWnd`
+
 ***
 
 ## AuWndCreate()
