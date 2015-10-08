@@ -10,4 +10,27 @@ _or_
 
 ***
 
-## AuWnd
+## AuWndCreate()
+
+**Syntax:**
+
+`thisWnd as AuWnd`
+
+
+***
+
+## AuWndDestroy()
+
+**Syntax:**
+
+`thisWnd as AuWnd`
+
+***
+
+## AuWndClose()
+
+**Syntax:**
+
+`thisWnd as AuWnd`
+
+***
