@@ -10,6 +10,7 @@
 
 `pages as long = 1`
 
+**Flags**
 `flags as long = 0`
 
 **Returns**
