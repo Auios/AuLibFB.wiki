@@ -34,3 +34,9 @@ _or_
 `thisWnd as AuWnd`
 
 ***
+
+## AuWndDump()
+
+`thisWnd as AuWnd`
+
+***
