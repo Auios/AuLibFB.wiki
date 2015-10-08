@@ -1,5 +1,4 @@
 ## AuWndInit
-### Test
 
 `w as long = 640`
 
@@ -13,7 +12,6 @@
 
 `flags as long = 0`
 
-
-Returns
+**Returns**
 
 `as AuWnd`
