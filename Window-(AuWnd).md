@@ -1,6 +1,6 @@
 ### AuWndInit
 
-w as long = 640
+`w as long = 640`
 
 h as long = 480
 
