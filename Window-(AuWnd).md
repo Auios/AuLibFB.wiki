@@ -41,6 +41,8 @@ _or_
 
 ## AuWndDump()
 
+**Syntax:**
+
 `thisWnd as AuWnd`
 
 ***
