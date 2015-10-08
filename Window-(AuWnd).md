@@ -15,4 +15,4 @@
 
 Returns
 
-   `as AuWnd`
+    `as AuWnd`
